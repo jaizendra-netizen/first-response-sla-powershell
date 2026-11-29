@@ -1,0 +1,10 @@
+{
+  "name": "FirstResponse",
+  "description": "PowerShell module: first response time per item against an SLA in hours you set, with the unanswered items oldest first, from a CSV.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
